@@ -21,6 +21,8 @@ If these files are found, spectabis creates a tile (single image inside a wrappa
 
 When spectabis wants to do anything with these files or launch a game, it simply checks the tag of clicked image and does the magic.
 
+# Notes
+
 It's no rocket science, but it's simple enough for these profiles to be highly-portable and easily editable by hand. If you're making a similar frontend, I'd suggest using something like this. Maybe I'd use an .xml file instead of .ini.
 
 Only limitation I've found so far is that you can't use certain characters for game titles.
