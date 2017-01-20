@@ -20,3 +20,9 @@ Controls the image quality of loaded game covers. Different values might increas
 > pluginDir=C:\some\directory\to\plugin\folder
 
 Specify PCSX2 plugin folder. Execlude the last "\"
+
+
+## [Input]
+> EnableXinput=false
+
+For debugging purposes. XInput is implemented, but doesn't respond to any inputs yet.
