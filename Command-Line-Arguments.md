@@ -7,3 +7,4 @@ Saved here for sake of documentation.
 * -ignoreprofiles : Don't load any game profiles
 * -ignorexinput : disable xInput listener
 * -console : display debug console
+* -profile "GAME NAME" : launch a game profile, if one exists
