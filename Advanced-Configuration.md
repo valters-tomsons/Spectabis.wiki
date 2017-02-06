@@ -16,11 +16,6 @@ Fant, Linear, NearestNeighbor, LowQuality, HighQuality, Unspecified
 
 Controls the image quality of loaded game covers. Different values might increase memory usage.
 
-## [Directories]
-> pluginDir=C:\some\directory\to\plugin\folder
-
-Specify PCSX2 plugin folder. Execlude the last "\"
-
 
 ## [Input]
 > EnableXinput=false
